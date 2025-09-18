@@ -63,15 +63,15 @@ canvas#particles {
   padding: 4rem 2rem;
   background: #181818;
   text-align: center;
-  max-width: 500px;       /* ✅ Limite la largeur */
-  margin: 0 auto;          /* ✅ Centre la section */
-  border-radius: 10px;     /* ✅ Optionnel : arrondir les bords */
-  box-shadow: 0 0 250px rgba(255, 255, 255, 0.349);
+  max-width: 500px;     
+  margin: 0 auto;        
+  border-radius: 10px;    
+  box-shadow: 0 0 100px rgba(255, 255, 255, 0.349);
   transition: 0.3s;
 }
 
 .videos:hover {
-  box-shadow: 0 0 125px rgb(255, 0, 0); /* ✅ Optionnel : effet de profondeur */
+  box-shadow: 0 0 125px rgb(255, 0, 0);
 }
 
 .videos h2 {
@@ -88,12 +88,15 @@ canvas#particles {
 .video-card {
   overflow: hidden;
   border-radius: 10px;
-  box-shadow: 0 0 20px rgba(255, 60, 60, 0.2);
+  box-shadow: 0 0 20px rgb(105, 97, 97);
   transition: transform 0.3s ease;
 }
 
 .video-card:hover {
   transform: scale(1.05);
+  box-shadow: 0 0 50px;
+  color: #ff0000;
+  transition: 0.5s;
 }
 
 iframe {
@@ -105,7 +108,7 @@ iframe {
 .reveal {
   opacity: 0;
   transform: translateY(40px);
-  transition: all 1s ease;
+  transition: all 2s ease;
 }
 
 .reveal.visible {
@@ -139,12 +142,12 @@ iframe {
   border-radius: 5px;
   cursor: pointer;
   transition: 0.3s;
-  box-shadow: 0px 0px 25px red;
+  box-shadow: 0px 0px 10px rgb(122, 107, 107);
 }
 
 .button:hover {
   background: rgb(255, 0, 0);
   color:  rgb(0, 0, 0);
   box-shadow: 0px 0px 50px red;
+  transition: 0.5s;
 }
-
